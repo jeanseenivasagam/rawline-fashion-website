@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAWLINE — Heavyweight Streetwear</title>
+  <meta name="description" content="Heavyweight hoodies, boxy tees and ripstop cargos, cut in small runs. Drop 07 is live. Free delivery over $100 and free 30-day returns." />
+  <meta name="theme-color" content="#7F8B80" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Instrument+Serif&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ============================================================
+     ICON SPRITE (inline SVG, referenced with <use href="#i-…">)
+     ============================================================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1.2-3.5 4-5 7-5s5.8 1.5 7 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11.5a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16.8" cy="7.2" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14a3.5 3.5 0 0 0-3.5 3.5V11H8v3.5h2.5V21H14v-6.5h2.5L17 11h-3V9a.5.5 0 0 1 .5-.5Z" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m10.5 9.5 4 2.5-4 2.5v-5Z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============================================================
+     HOW IMAGE SLOTS WORK
+     Every image lives in a <div class="media"> whose aspect ratio is
+     locked with the CSS variable --ar. The box reserves its space
+     before the image loads, so nothing shifts. Images are cropped
+     with object-fit: cover, so a file that is slightly off-ratio
+     still fits.
+     If a file is missing, js/main.js shows a striped placeholder
+     with the filename + size taken from data-label.
+     ============================================================ -->
+
+<!-- ============================================================
+     01 · HERO
+     ============================================================ -->
+<header class="hero hero--editorial" id="top">
+  <!-- IMAGE: assets/hero-model.jpg  16:10 · 2400×1500 (all breakpoints)
+       Two models side by side between 46% and 84% across, heads ~28–30% down,
+       so there is headroom on desktop and the faces sit clear of the type on
+       phones. Prompt: docs/STOREFRONT-ASSETS.md, Batch A.
+       Falls back to assets/hero-editorial.jpg (current single-model shot)
+       until hero-model.jpg exists. -->
+  <div class="media media--hero" data-label="hero-model.jpg · 16:10 · 2400×1500">
+    <img src="assets/hero-model.jpg" data-fallback="assets/hero-editorial.jpg" width="2400" height="1500" alt="Two models in RAWLINE Drop 07: a heather-grey 420 Hoodie with black ripstop cargos, and a slate raglan crew with wide black cargos" data-fallback-alt="Model in a black chore jacket over a charcoal hoodie and black ripstop cargos, seated on a steel stool" fetchpriority="high" />
+  </div>
+
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="logo">RAWLINE</a>
+
+    <ul class="nav__links" id="nav-links">
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="collections.html">Collection</a></li>
+      <li><a href="new.html">New</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" aria-label="Search"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn bag-btn" type="button" aria-label="Bag, 0 items">
+        <svg><use href="#i-bag"/></svg><span class="bag-count" hidden>0</span>
+      </button>
+      <button class="icon-btn hide-sm" type="button" aria-label="Account"><svg><use href="#i-user"/></svg></button>
+      <button class="icon-btn nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="hero__cover">
+    <p class="hero__kicker">Drop 07 · Live now</p>
+    <h1 class="hero__title"><span>Tough Urban</span> <span>Gear.</span></h1>
+    <div class="hero__intro">
+      <p>A 420gsm hoodie, ripstop cargos and tees heavy enough to hold their shape. Cut in small runs and washed before they’re sewn.</p>
+      <div class="hero__ctas">
+        <a href="new.html" class="btn btn--light">Shop the Drop <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+        <a href="collections.html" class="btn btn--ghost">Explore Collection <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="hero__issue" aria-label="In this drop">
+    <p class="hero__issue-no">N°07 <span>AW / 26</span></p>
+    <ol>
+      <li><span>01</span>420gsm fleece</li>
+      <li><span>02</span>Cotton ripstop</li>
+      <li><span>03</span>Small runs</li>
+    </ol>
+  </aside>
+
+  <div class="hero__bottom">
+    <div class="trust glass">
+      <!-- IMAGES: assets/avatar-01.jpg … avatar-04.jpg · 1:1 · 160×160 -->
+      <div class="avatars">
+        <span class="media media--avatar" style="--ar:1/1" data-label="avatar-01"><img src="assets/avatar-01.jpg" width="160" height="160" alt="" /></span>
+        <span class="media media--avatar" style="--ar:1/1" data-label="avatar-02"><img src="assets/avatar-02.jpg" width="160" height="160" alt="" /></span>
+        <span class="media media--avatar" style="--ar:1/1" data-label="avatar-03"><img src="assets/avatar-03.jpg" width="160" height="160" alt="" /></span>
+        <span class="media media--avatar" style="--ar:1/1" data-label="avatar-04"><img src="assets/avatar-04.jpg" width="160" height="160" alt="" /></span>
+      </div>
+      <!-- PLACEHOLDER FIGURE: replace with your real order count. -->
+      <div class="trust__stat"><strong>38K</strong><span>Orders shipped<br />since 2019</span></div>
+    </div>
+
+    <ul class="chips" aria-label="Popular categories">
+      <li><a class="chip glass" href="shop.html?cat=hoodies">Hoodies &amp; Sweats</a></li>
+      <li><a class="chip glass" href="shop.html?cat=tees">Shirts &amp; Tees</a></li>
+      <li><a class="chip glass" href="shop.html?cat=bottoms">Bottoms</a></li>
+      <li><a class="chip glass" href="shop.html?cat=accessories">Accessories</a></li>
+      <li><a class="chip glass" href="new.html">New in</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================================================
+     02 · NEW ARRIVALS
+     IMAGES: assets/arrivals-01.jpg … arrivals-03.jpg · 4:5 · 1200×1500
+     ============================================================ -->
+<section class="section container" id="arrivals" aria-labelledby="arrivals-title">
+  <div class="section-head">
+    <div>
+      <h2 id="arrivals-title">New Arrivals</h2>
+      <p>Three pieces from Drop 07. Small runs, so sizes go quickly.</p>
+    </div>
+    <a href="new.html" class="btn">See All <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+  </div>
+
+  <div class="grid-3">
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="arrivals-01.jpg · 4:5 · 1200×1500">
+        <img src="assets/arrivals-01.jpg" width="1200" height="1500" loading="lazy" alt="Model wearing the 420 Hoodie in heather grey" />
+        <span class="badge">New</span>
+        <button class="product__add" type="button" aria-label="Add 420 Hoodie to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>420 Hoodie — Heather Grey</h3>
+      <p>420gsm brushed fleece, garment-dyed. Our heaviest hoodie.</p>
+      <div class="price"><span>$98</span></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="arrivals-02.jpg · 4:5 · 1200×1500">
+        <img src="assets/arrivals-02.jpg" width="1200" height="1500" loading="lazy" alt="Model wearing a stone-grey heavyweight boxy tee" />
+        <span class="badge badge--lilac">Best seller</span>
+        <button class="product__add" type="button" aria-label="Add Boxy Tee to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Boxy Tee — Stone</h3>
+      <p>Dense 240gsm jersey with a collar that stays flat.</p>
+      <div class="price"><span>$42</span></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="arrivals-03.jpg · 4:5 · 1200×1500">
+        <img src="assets/arrivals-03.jpg" width="1200" height="1500" loading="lazy" alt="Black utility cargo pants shown on an invisible mannequin" />
+        <span class="badge">New</span>
+        <button class="product__add" type="button" aria-label="Add Ripstop Cargo to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Ripstop Cargo — Black</h3>
+      <p>Cotton ripstop, six pockets, tapered from the knee.</p>
+      <div class="price"><span>$98</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================
+     03 · UPGRADE YOUR WARDROBE (curved 3D carousel)
+     IMAGES: assets/wardrobe-01.jpg … wardrobe-09.jpg · 3:4 · 900×1200
+     Reuses avatar-01 … avatar-03
+     ============================================================ -->
+<section class="band" aria-labelledby="wardrobe-title">
+  <div class="container center reveal">
+    <div class="avatars avatars--center">
+      <span class="media media--avatar" style="--ar:1/1" data-label="avatar-01"><img src="assets/avatar-01.jpg" width="160" height="160" alt="" loading="lazy" /></span>
+      <span class="media media--avatar" style="--ar:1/1" data-label="avatar-02"><img src="assets/avatar-02.jpg" width="160" height="160" alt="" loading="lazy" /></span>
+      <span class="media media--avatar" style="--ar:1/1" data-label="avatar-03"><img src="assets/avatar-03.jpg" width="160" height="160" alt="" loading="lazy" /></span>
+    </div>
+    <h2 id="wardrobe-title">The AW26 Lookbook</h2>
+    <p class="lede">Nine looks from the Drop 07 shoot, styled with pieces from the core range. Drag to browse.</p>
+    <a href="#collection" class="btn">Shop the looks <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+  </div>
+
+  <div class="curve" aria-roledescription="carousel" aria-label="Lookbook">
+    <div class="curve__stage">
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-01.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-01.jpg" width="900" height="1200" loading="lazy" alt="Black graphic tee on a hanger" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-02.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-02.jpg" width="900" height="1200" loading="lazy" alt="Black leather tote bag" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-03.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-03.jpg" width="900" height="1200" loading="lazy" alt="Man in a washed cap and black hoodie" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-04.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-04.jpg" width="900" height="1200" loading="lazy" alt="Steel watch on a wrist" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-05.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-05.jpg" width="900" height="1200" loading="lazy" alt="Black oversized tee hanging on a clothing rail" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-06.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-06.jpg" width="900" height="1200" loading="lazy" alt="Hand holding a chunky black sneaker" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-07.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-07.jpg" width="900" height="1200" loading="lazy" alt="Model in a ribbed charcoal beanie" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-08.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-08.jpg" width="900" height="1200" loading="lazy" alt="Nylon crossbody bag worn across the chest" /></div></figure>
+      <figure class="curve__slide"><div class="media" style="--ar:3/4" data-label="wardrobe-09.jpg · 3:4 · 900×1200"><img src="assets/wardrobe-09.jpg" width="900" height="1200" loading="lazy" alt="Close-up of a washed denim jacket" /></div></figure>
+    </div>
+    <div class="curve__dots" role="tablist" aria-label="Choose slide"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     04 · WHY CHOOSE US
+     IMAGES: assets/why-01.jpg · 4:5 · 1200×1500
+             assets/why-02.jpg · 1:1 · 600×600
+     ============================================================ -->
+<section class="section container" id="why" aria-labelledby="why-title">
+  <div class="section-head">
+    <div>
+      <h2 id="why-title">Why RAWLINE</h2>
+      <p>Fabric we test before we cut, fits we check on real people, and a returns policy that doesn&rsquo;t make you fight for it.</p>
+    </div>
+    <a href="about.html" class="btn">How we make it <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+  </div>
+
+  <div class="why">
+    <article class="why__card why__card--image reveal">
+      <div class="media" style="--ar:4/5" data-label="why-01.jpg · 4:5 · 1200×1500">
+        <img src="assets/why-01.jpg" width="1200" height="1500" loading="lazy" alt="Low-angle shot of a model in a black hoodie against the sky" />
+      </div>
+      <span class="why__tag glass">Pre-washed, pre-shrunk</span>
+    </article>
+
+    <article class="why__card why__card--cream reveal">
+      <!-- SAMPLE REVIEW: replace with a real customer quote (with permission) before launch. -->
+      <div class="stars" aria-label="Rated 4 out of 5">
+        <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+      </div>
+      <p class="why__big">&ldquo;Heaviest hoodie I own and it still fits the way it did in March. Only knocked a star off because grey shows everything.&rdquo;</p>
+      <div class="why__foot">
+        <h3>Jordan T., 420 Hoodie, size L</h3>
+        <p>We show the four-star reviews as well as the five-star ones.</p>
+      </div>
+    </article>
+
+    <article class="why__card why__card--dark reveal">
+      <h3>Free returns, 30 days</h3>
+      <p>Wrong size? Start a return from your order email and we&rsquo;ll send a prepaid label. Exchanges ship as soon as yours is scanned.</p>
+      <div class="why__notch media" style="--ar:1/1" data-label="why-02.jpg · 1:1 · 600×600">
+        <img src="assets/why-02.jpg" width="600" height="600" loading="lazy" alt="Smiling customer in dark sunglasses" />
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================
+     05 · OUR NEW COLLECTION
+     IMAGES: assets/collection-01.jpg … collection-06.jpg · 4:5 · 1200×1500
+     ============================================================ -->
+<section class="section container" id="collection" aria-labelledby="collection-title">
+  <div class="section-head section-head--center">
+    <h2 id="collection-title">The Core Range</h2>
+    <p>The pieces we keep in stock all year. Same fabric, same pattern and same size chart every time you reorder.</p>
+  </div>
+
+  <div class="grid-3">
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-01.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-01.jpg" width="1200" height="1500" loading="lazy" alt="Model in a black pullover hoodie" />
+        <span class="badge badge--dark">13% off</span>
+        <button class="product__add" type="button" aria-label="Add Loopback Hoodie to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Loopback Hoodie — Black</h3>
+      <p>Midweight loopback, double-layer hood, no drawcords.</p>
+      <div class="price"><span>$85</span><s>$98</s></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-02.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-02.jpg" width="1200" height="1500" loading="lazy" alt="Black wide-leg cargo pants on an invisible mannequin" />
+        <span class="badge badge--hot">Selling fast</span>
+        <button class="product__add" type="button" aria-label="Add Wide Cargo to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Wide Cargo — Black</h3>
+      <p>Wide straight leg, bellow pockets, drawcord hems.</p>
+      <div class="price"><span>$105</span></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-03.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-03.jpg" width="1200" height="1500" loading="lazy" alt="Model in an oversized white printed tee" />
+        <span class="badge">New</span>
+        <button class="product__add" type="button" aria-label="Add Everyday Tee to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Everyday Tee — White</h3>
+      <p>Heavy, opaque white with a small tonal chest print.</p>
+      <div class="price"><span>$38</span></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-04.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-04.jpg" width="1200" height="1500" loading="lazy" alt="Model in a slate sweatshirt carrying a black duffel bag" />
+        <span class="badge badge--dark">15% off</span>
+        <button class="product__add" type="button" aria-label="Add Raglan Crew to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Raglan Crew — Slate</h3>
+      <p>Brushed loopback crew with raglan sleeves.</p>
+      <div class="price"><span>$78</span><s>$92</s></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-05.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-05.jpg" width="1200" height="1500" loading="lazy" alt="Model in a sage striped poplin shirt" />
+        <span class="badge badge--lilac">Best seller</span>
+        <button class="product__add" type="button" aria-label="Add Poplin Shirt to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Poplin Shirt — Sage Stripe</h3>
+      <p>Yarn-dyed poplin. Wear it buttoned or open over a tee.</p>
+      <div class="price"><span>$88</span></div>
+    </article>
+
+    <article class="product reveal">
+      <div class="product__media media" style="--ar:4/5" data-label="collection-06.jpg · 4:5 · 1200×1500">
+        <img src="assets/collection-06.jpg" width="1200" height="1500" loading="lazy" alt="Model in a white oversized graphic tee" />
+        <span class="badge badge--hot">Selling fast</span>
+        <button class="product__add" type="button" aria-label="Add Back Print Tee to bag"><svg><use href="#i-plus"/></svg></button>
+      </div>
+      <h3>Back Print Tee — White</h3>
+      <p>Heavy white tee with the Drop 07 back print.</p>
+      <div class="price"><span>$45</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================
+     06 · BUILT FOR THE STREETS (bento lookbook)
+     IMAGES: assets/lookbook-01.jpg · 4:5 · 1200×1500   (small tile)
+             assets/lookbook-02.jpg · 8:5 · 2400×1500   (wide tile, card overlays right side)
+             assets/lookbook-03.jpg · 8:5 · 2400×1500   (wide tile, card overlays left side)
+             assets/lookbook-04.jpg · 4:5 · 1200×1500   (small tile)
+     ============================================================ -->
+<section class="section container" aria-labelledby="streets-title">
+  <div class="section-head">
+    <div>
+      <h2 id="streets-title">Built for the Streets</h2>
+      <p>Drop 07 in full: two cargos, two printed tees and the accessories we built around them.</p>
+    </div>
+  </div>
+
+  <div class="bento">
+    <div class="bento__row">
+      <div class="bento__tile reveal">
+        <div class="media" style="--ar:4/5" data-label="lookbook-01.jpg · 4:5 · 1200×1500">
+          <img src="assets/lookbook-01.jpg" width="1200" height="1500" loading="lazy" alt="Woman in a relaxed striped shirt" />
+        </div>
+      </div>
+      <div class="bento__tile bento__tile--wide reveal">
+        <div class="media media--fill" data-label="lookbook-02.jpg · 8:5 · 2400×1500">
+          <img src="assets/lookbook-02.jpg" width="2400" height="1500" loading="lazy" alt="Steel smartwatch on a split grey and blush background" />
+        </div>
+        <div class="promo glass glass--light promo--right">
+          <strong class="promo__title">The finishing pieces.</strong>
+          <p>A field watch, a leather tote, a washed cap and a crossbody, in the same five colours as everything else.</p>
+          <a href="shop.html?cat=accessories" class="btn btn--sm">Shop accessories <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bento__row bento__row--flip">
+      <div class="bento__tile bento__tile--wide reveal">
+        <div class="media media--fill" data-label="lookbook-03.jpg · 8:5 · 2400×1500">
+          <img src="assets/lookbook-03.jpg" width="2400" height="1500" loading="lazy" alt="White baseball cap on a split pale blue and white background" />
+        </div>
+        <div class="promo glass glass--light promo--left">
+          <strong class="promo__title">Washed after it’s sewn.</strong>
+          <p>Our caps and garment-dyed pieces go through one more wash after sewing, so they’re soft from day one and won’t shrink in yours.</p>
+          <a href="shop.html" class="btn btn--sm">Shop all <span class="btn__icon"><svg><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+      <div class="bento__tile reveal">
+        <div class="media" style="--ar:4/5" data-label="lookbook-04.jpg · 4:5 · 1200×1500">
+          <img src="assets/lookbook-04.jpg" width="1200" height="1500" loading="lazy" alt="Black leather jacket hanging in warm hard light" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     07 · CUSTOMER FEEDBACK
+     IMAGES: assets/testimonial-01.jpg … testimonial-03.jpg · 4:3 · 1600×1200
+     ============================================================ -->
+<section class="section container" aria-labelledby="feedback-title">
+  <div class="section-head"><h2 id="feedback-title">From people who wear it</h2></div>
+  <!-- SAMPLE REVIEWS: names and quotes are placeholders. Replace them with real customer reviews, used with permission, before launch. -->
+
+  <div class="quotes" aria-roledescription="carousel" aria-live="polite">
+    <article class="quote is-active">
+      <div class="media" style="--ar:4/3" data-label="testimonial-01.jpg · 4:3 · 1600×1200">
+        <img src="assets/testimonial-01.jpg" width="1600" height="1200" loading="lazy" alt="Black-and-white portrait of Alexa J." />
+      </div>
+      <div class="quote__body">
+        <blockquote>“I’m 5’6” and went with an S in the Boxy Tee. It’s short in the body, which I wanted, and the collar is still flat after a summer of washing. Bought the black one next.”</blockquote>
+        <div class="quote__by"><strong>Alexa J.</strong><span>Boxy Tee — Stone, size S</span></div>
+      </div>
+    </article>
+    <article class="quote">
+      <div class="media" style="--ar:4/3" data-label="testimonial-02.jpg · 4:3 · 1600×1200">
+        <img src="assets/testimonial-02.jpg" width="1600" height="1200" loading="lazy" alt="Black-and-white portrait of Marcus H." />
+      </div>
+      <div class="quote__body">
+        <blockquote>“I carry two lenses and a battery in the side pockets most days, and the corners haven’t started to go. They faded slightly to charcoal after a couple of months. I like it, but worth knowing.”</blockquote>
+        <div class="quote__by"><strong>Marcus H.</strong><span>Ripstop Cargo — Black, size M</span></div>
+      </div>
+    </article>
+    <article class="quote">
+      <div class="media" style="--ar:4/3" data-label="testimonial-03.jpg · 4:3 · 1600×1200">
+        <img src="assets/testimonial-03.jpg" width="1600" height="1200" loading="lazy" alt="Black-and-white portrait of Priya R." />
+      </div>
+      <div class="quote__body">
+        <blockquote>“Customer care told me to size down to an M and it’s exactly right: roomy without swamping me. It’s heavy enough that I don’t bother with a jacket until about November.”</blockquote>
+        <div class="quote__by"><strong>Priya R.</strong><span>420 Hoodie — Heather Grey, size M</span></div>
+      </div>
+    </article>
+
+    <div class="quotes__nav">
+      <button class="round-btn" type="button" data-quote="prev" aria-label="Previous review"><svg><use href="#i-left"/></svg></button>
+      <button class="round-btn round-btn--dark" type="button" data-quote="next" aria-label="Next review"><svg><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     08 · NEWSLETTER — STEP INTO STYLE
+     IMAGE: assets/newsletter-01.jpg · 4:3 · 1600×1200
+     The photo uses mix-blend-mode: multiply, so a backdrop close to
+     #E6DED3 melts into the card.
+     ============================================================ -->
+<section class="section container" aria-labelledby="news-title">
+  <div class="news reveal">
+    <div class="news__copy">
+      <h2 id="news-title">Hear about drops first</h2>
+      <p>One email a few days before each drop, and one when your size is back in stock. No daily discount codes.</p>
+      <form class="news__form" novalidate>
+        <label class="sr-only" for="news-email">Email address</label>
+        <input id="news-email" type="email" name="email" placeholder="Your email" autocomplete="email" required />
+        <button class="btn btn--light btn--sm" type="submit">Sign up</button>
+      </form>
+      <p class="news__msg" role="status"></p>
+    </div>
+    <div class="news__media media" style="--ar:4/3" data-label="newsletter-01.jpg · 4:3 · 1600×1200">
+      <img src="assets/newsletter-01.jpg" width="1600" height="1200" loading="lazy" alt="Legs in cream trousers and tan suede ankle boots mid-stride" />
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     09 · FOOTER
+     IMAGE: assets/footer-video-poster.jpg · 4:3 · 1200×900
+     ============================================================ -->
+<footer class="footer" id="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--lime">RAWLINE</a>
+      <p>Heavyweight streetwear, cut in small runs and made to be worn hard. Designed in our studio since 2019.</p>
+      <h4>Follow us</h4>
+      <div class="socials">
+        <a href="#" aria-label="X"><svg><use href="#i-x"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+      </div>
+    </div>
+
+    <nav class="footer__col" aria-label="Footer">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="shop.html">Shop all</a></li>
+        <li><a href="new.html">New arrivals</a></li>
+        <li><a href="about.html">Our story</a></li>
+        <li><a href="contact.html#faq">Shipping &amp; returns</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul class="contact">
+        <li><svg><use href="#i-phone"/></svg><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+        <li><svg><use href="#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+        <li><svg><use href="#i-pin"/></svg><span>Your street address,<br />City, Country</span></li>
+      </ul>
+    </div>
+
+    <!-- Static still from the AW26 shoot. Not clickable by design. -->
+    <div class="footer__video" aria-hidden="true">
+      <span class="media" style="--ar:4/3" data-label="footer-video-poster.jpg · 4:3 · 1200×900">
+        <img src="assets/footer-video-poster.jpg" width="1200" height="900" loading="lazy" alt="" />
+      </span>
+      <span class="footer__video-label">AW26 · Shot on location</span>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>© <span data-year></span> RAWLINE. All rights reserved.</p>
+    <div class="socials socials--sm">
+      <a href="#" aria-label="X"><svg><use href="#i-x"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+    </div>
+    <p><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></p>
+  </div>
+</footer>
+
+
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

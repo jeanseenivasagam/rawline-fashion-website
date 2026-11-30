@@ -1,0 +1,6 @@
+# Normalise text line endings in the repo; keep images and icons byte-exact
+* text=auto
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ico binary

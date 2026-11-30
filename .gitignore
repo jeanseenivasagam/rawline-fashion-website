@@ -1,0 +1,24 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Secrets: none exist today; keep it that way
+.env
+.env.*
+*.pem
+*.key
+
+# Netlify CLI + build output (dist/ is created on Netlify from the files below)
+.netlify/
+dist/
+
+# Tooling
+node_modules/
+*.log
+
+# Local AI-assistant settings
+.claude/

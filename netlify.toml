@@ -1,0 +1,31 @@
+# Netlify config for the RAWLINE static site.
+#
+# Credits (Free plan): every successful production deploy costs 15 credits;
+# Deploy Previews and branch deploys are free. The settings below avoid
+# paying for deploys that change nothing on the live site.
+
+[build]
+  # Publish only the site itself. docs/, README.md and this file stay in the
+  # repo but are never served at rawline.netlify.app/docs/...
+  # (Netlify has no .netlifyignore for Git deploys; copying into dist/ is the
+  # supported way to leave files out.)
+  command = "mkdir -p dist && cp -r *.html favicon.ico site.webmanifest css js assets dist/ && rm -f dist/assets/hero-01.jpg dist/assets/hero-01-mobile.jpg"
+  publish = "dist"
+
+  # Skip the build entirely when a push only touches docs or Markdown.
+  # Exit code 0 = "nothing to deploy". A skipped build produces no deploy.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)docs/' ':(exclude)*.md' ':(exclude).gitignore'"
+
+# Images and icons don't change often; let browsers reuse them for a day
+# instead of re-checking on every page view. Filenames aren't hashed, so keep
+# this short: a replaced image shows up within 24 hours, sooner on hard refresh.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
