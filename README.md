@@ -1,6 +1,6 @@
 # RAWLINE
 
-**Live site: [rawline-fashion-website.netlify.app](https://rawline-fashion-website.netlify.app)**
+**Live site: [Rawline - Fashion Website](https://rawline-fashion-website.netlify.app)**
 
 RAWLINE is a storefront for a small streetwear label that makes heavyweight essentials: 420gsm hoodies, boxy tees and ripstop cargos. The look is closer to a magazine than a typical shop, with large type, muted colours and plenty of room around the photography.
 
