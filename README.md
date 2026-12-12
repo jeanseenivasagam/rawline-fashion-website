@@ -93,4 +93,4 @@ Then open http://localhost:8000.
 
 ## Deployment
 
-The site is hosted on Netlify and redeploys when changes are pushed to `main`. `netlify.toml` publishes only the website files, so this README and the `docs/` folder aren't part of the live site.
+The site is hosted on Netlify and redeploys when site files change on `main`; pushes that only touch Markdown or `docs/` are skipped. `netlify.toml` publishes only the website files, so this README and the `docs/` folder aren't part of the live site.
